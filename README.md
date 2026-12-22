@@ -92,3 +92,7 @@
     </servlet-mapping>
 </web-app>
 ```
+
+## 许可证
+
+本项目的原创代码采用 [MITNC-1.0](LICENSE)。Maven Wrapper（`mvnw`、`mvnw.cmd` 和 `.mvn/`）及第三方依赖沿用各自的许可证。

@@ -10,6 +10,13 @@
     <name>servlet-plus</name>
     <packaging>war</packaging>
 
+    <licenses>
+        <license>
+            <name>MIT + NO CLAUDE License (MITNC-1.0)</name>
+            <url>https://github.com/patrick-0079/servlet-plus/blob/master/LICENSE</url>
+        </license>
+    </licenses>
+
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.target>11</maven.compiler.target>
